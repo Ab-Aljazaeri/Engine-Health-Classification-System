@@ -1,0 +1,6 @@
+id: 161114
+name: B-25 Mitchell Low Pass Overhead
+license: http://creativecommons.org/licenses/by-nc/3.0/
+duration: 20.3537
+username: Fight2FlyPhoto
+tags: ['Airplane', 'Airshow', 'B25', 'Bomber', 'Cyclone', 'Engine', 'Flight', 'Flyby', 'Flying', 'Mitchell', 'North-American-Aviation', 'Plane', 'RAF', 'USAAF', 'Warbird', 'Wright', 'WWII']

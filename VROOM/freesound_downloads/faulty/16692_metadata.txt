@@ -1,0 +1,6 @@
+id: 16692
+name: 1982 Z28-Start Cold-Idle-Off001.wav
+license: http://creativecommons.org/licenses/by-nc/3.0/
+duration: 27.5293
+username: weebrian
+tags: ['auto', 'car', 'hotrod', 'v-8']

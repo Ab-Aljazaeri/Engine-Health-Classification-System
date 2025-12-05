@@ -1,0 +1,6 @@
+id: 756001
+name: Car Rough Idle (Exhaust Mic)
+license: https://creativecommons.org/licenses/by/4.0/
+duration: 27.4286
+username: EvanBoyerman
+tags: ['car', 'city', 'engine', 'exhaust', 'guttural', 'idle', 'idling', 'ignition', 'motor', 'racing', 'rumble', 'slow', 'sports-car', 'vehicle', 'vroom']

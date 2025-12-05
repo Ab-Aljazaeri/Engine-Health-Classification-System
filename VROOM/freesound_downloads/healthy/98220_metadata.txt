@@ -1,0 +1,6 @@
+id: 98220
+name: refrigerator motor.wav
+license: http://creativecommons.org/licenses/by/3.0/
+duration: 21.8979
+username: Tomlija
+tags: ['appliance', 'appliances', 'broken', 'compressor', 'cool', 'cooler', 'drone', 'droning', 'electric', 'electric-motor', 'engine', 'freezer', 'fridge', 'fridge-motor', 'h4n', 'household', 'hum', 'humming', 'kitchen', 'malfunction', 'malfunctioning', 'motor', 'rattle', 'rattling', 'refrigerator', 'running', 'sfx', 'supermarket', 'throb', 'throbbing', 'tomlija', 'whine', 'zoom']

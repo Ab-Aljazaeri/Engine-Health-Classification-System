@@ -1,0 +1,6 @@
+id: 536668
+name: riff_08.wav
+license: http://creativecommons.org/publicdomain/zero/1.0/
+duration: 15.4259
+username: Jackie-makes-noiz
+tags: ['bass', 'bassguitar', 'bassline', 'loop', 'riff', 'rough']

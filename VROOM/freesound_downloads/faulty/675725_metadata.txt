@@ -1,0 +1,6 @@
+id: 675725
+name: S41-23 Car bearing knocking; bad auto engine; loop.wav
+license: http://creativecommons.org/publicdomain/zero/1.0/
+duration: 9.00844
+username: craigsmith
+tags: ['35mm-Mag', 'Bad-car-engine', 'COMBUSTION', 'MOTORS', 'Optical', 'Vintage']

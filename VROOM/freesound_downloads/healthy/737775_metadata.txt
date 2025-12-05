@@ -1,0 +1,6 @@
+id: 737775
+name: Motorcycle - Harley Davidson vintage
+license: http://creativecommons.org/publicdomain/zero/1.0/
+duration: 11.401
+username: Vrymaa
+tags: ['bike', 'biker', 'davidson', 'engine', 'exhaust', 'field-recording', 'harley', 'harley-davidson', 'harleydavidson', 'heavy', 'idle', 'motard', 'moto', 'motor', 'motorbike', 'motorcycle', 'noise', 'rev', 'revving', 'start', 'vintage', 'vroum']

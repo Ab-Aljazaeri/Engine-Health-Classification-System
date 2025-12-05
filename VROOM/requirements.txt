@@ -1,0 +1,33 @@
+# Core Dependencies
+numpy>=1.20.0           # Numerical computing and array operations
+scipy>=1.7.0            # Scientific computing and signal processing
+scikit-learn>=1.0.0      # Machine learning algorithms and utilities
+matplotlib>=3.4.0        # Data visualization and plotting
+joblib>=1.1.0           # Model persistence
+requests>=2.26.0         # For downloading audio files
+pydub>=0.25.1           # Audio file format conversion
+librosa>=0.9.0          # Advanced audio analysis (future use)
+# Note: librosa requires ffmpeg to be installed on the system
+
+# Development Dependencies
+pytest>=6.2.5           # Testing framework
+pytest-cov>=2.12.0      # Test coverage reporting
+black>=21.12b0          # Code formatter
+flake8>=4.0.1           # Code linter
+jupyter>=1.0.0          # Interactive development
+ipykernel>=6.4.0        # Jupyter Python kernel
+
+# Audio Processing (included in requirements but may need system dependencies)
+pyaudio>=0.2.11         # Audio I/O (optional, for real-time processing)
+soundfile>=0.10.3       # Audio file I/O (alternative to pydub)
+
+# Note: Some packages may require system-level dependencies:
+# - ffmpeg (for audio processing)
+# - portaudio (for PyAudio)
+# - libsndfile (for soundfile)
+
+# To install all requirements:
+# pip install -r requirements.txt
+
+# For development environment:
+# pip install -r requirements-dev.txt

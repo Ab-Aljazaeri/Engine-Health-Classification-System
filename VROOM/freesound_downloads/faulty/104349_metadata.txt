@@ -1,0 +1,6 @@
+id: 104349
+name: Metal Machinery Rumbling in Large Basement 2.aif
+license: http://creativecommons.org/publicdomain/zero/1.0/
+duration: 5.5
+username: RutgerMuller
+tags: ['basement', 'big', 'church', 'clang', 'clanking', 'cling', 'construction', 'echo', 'engine', 'huge', 'iron', 'machine', 'metal', 'metallic', 'rattle', 'rattling', 'room', 'rumbling', 'shaking', 'speed']

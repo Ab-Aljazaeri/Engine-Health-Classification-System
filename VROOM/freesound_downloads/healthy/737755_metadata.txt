@@ -1,0 +1,6 @@
+id: 737755
+name: Motorcycle - Ducati
+license: http://creativecommons.org/publicdomain/zero/1.0/
+duration: 5.71465
+username: Vrymaa
+tags: ['bike', 'biker', 'ducati', 'engine', 'exhaust', 'field-recording', 'heavy', 'idle', 'motard', 'moto', 'motor', 'motorbike', 'motorcycle', 'noise', 'rev', 'revving', 'start', 'vroum']

@@ -1,0 +1,6 @@
+id: 434660
+name: StartingPowerWasher.wav
+license: http://creativecommons.org/publicdomain/zero/1.0/
+duration: 27.0934
+username: CLaforet
+tags: ['Generator', 'motor', 'Power-Washer', 'Pull-to-start', 'Small-Engine', 'Sputtering', 'Starting']

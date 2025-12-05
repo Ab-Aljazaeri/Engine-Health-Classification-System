@@ -1,0 +1,6 @@
+id: 140582
+name: A320 engines running 111228.wav
+license: https://creativecommons.org/licenses/by/4.0/
+duration: 9.07842
+username: LG
+tags: ['a320', 'airbus', 'airplane', 'airport', 'berlin-amsterdam', 'field-recording', 'flight', 'jet-engine', 'travel', 'trip']

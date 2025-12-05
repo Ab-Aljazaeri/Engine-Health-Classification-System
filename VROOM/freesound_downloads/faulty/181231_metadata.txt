@@ -1,0 +1,6 @@
+id: 181231
+name: remix of 181226__unfa__food-can-opening.flac
+license: https://creativecommons.org/licenses/by-nc/4.0/
+duration: 11.2563
+username: Timbre
+tags: ['181226', 'can', 'click', 'engine', 'knock', 'lid', 'mechanical', 'mechanism', 'metal', 'motor', 'noise', 'remix', 'ring-pull', 'rip', 'scrape', 'servo', 'snap', 'tear', 'unfa']
